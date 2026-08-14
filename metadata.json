@@ -1,0 +1,6 @@
+{
+  "name": "Elisa.ai",
+  "description": "A clean, modern, beginner-friendly AI chatbot with real-time AI responses, conversation session history, and full Diploma minor project starter files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
