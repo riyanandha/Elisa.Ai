@@ -6,11 +6,11 @@
   }
 }
 
-/* Noise texture & Minimalist Aesthetic custom styles */
+/* Noise texture & Minimalist Aesthetic custom styles - Brown & Beige Palette */
 .aesthetic-gradient-card {
-  --color-1: #f3ecde;
-  --color-2: #e581a2;
-  --color-3: #fce3ec;
+  --color-1: #faf5ec;
+  --color-2: #8c5836;
+  --color-3: #ebdcc4;
   background: radial-gradient(
       circle at 50% 100%,
       var(--color-1) 20%,
@@ -25,18 +25,105 @@
 }
 
 .aesthetic-title-gradient {
-  background: linear-gradient(135deg, #e581a2 0%, #ffb4c8 100%);
+  background: linear-gradient(135deg, #8c5836 0%, #b88661 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0px 4px 12px rgba(229, 129, 162, 0.25));
+  filter: drop-shadow(0px 4px 12px rgba(140, 88, 54, 0.25));
 }
 
 .aesthetic-title-dark-gradient {
-  background: linear-gradient(135deg, #d8688d 0%, #e581a2 100%);
+  background: linear-gradient(135deg, #703f22 0%, #8c5836 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
   color: transparent;
 }
+
+/* User's Custom Sign In Card Styles */
+.card {
+ width: 240px;
+ min-width: 220px;
+ padding: 1.9rem 1.2rem;
+ text-align: center;
+ background: #2a2b38;
+ box-sizing: border-box;
+}
+
+/*Inputs*/
+.field {
+ margin-top: .5rem;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: .5em;
+ background-color: #1f2029;
+ border-radius: 4px;
+ padding: .5em 1em;
+}
+
+.input-icon {
+ height: 1em;
+ width: 1em;
+ color: #ffeba7;
+ fill: currentColor;
+ shrink: 0;
+}
+
+.input-field {
+ background: none;
+ border: none;
+ outline: none;
+ width: 100%;
+ color: #d3d3d3;
+}
+
+/*Text*/
+.title {
+ margin-bottom: 1rem;
+ font-size: 1.5em;
+ font-weight: 500;
+ color: #f5f5f5;
+}
+
+/*Buttons*/
+.btn {
+ margin: 1rem 0;
+ border: none;
+ border-radius: 4px;
+ font-weight: bold;
+ font-size: .8em;
+ text-transform: uppercase;
+ padding: 0.6em 1.2em;
+ background-color: #ffeba7;
+ color: #5e6681;
+ box-shadow: 0 8px 24px 0 rgb(255 235 167 / 20%);
+ transition: all .3s ease-in-out;
+ cursor: pointer;
+}
+
+.btn-link {
+ color: #f5f5f5;
+ display: block;
+ font-size: .75em;
+ transition: color .3s ease-out;
+ text-decoration: none;
+}
+
+/*Hover & focus*/
+.field input:focus::placeholder {
+ opacity: 0;
+ transition: opacity .3s;
+}
+
+.btn:hover {
+ background-color: #5e6681;
+ color: #ffeba7;
+ box-shadow: 0 8px 24px 0 rgb(16 39 112 / 20%);
+}
+
+.btn-link:hover {
+ color: #ffeba7;
+}
+

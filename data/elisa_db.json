@@ -1,0 +1,283 @@
+{
+  "users": [
+    {
+      "id": "user-admin-001",
+      "name": "Elisa Administrator",
+      "email": "admin@elisa.ai",
+      "passwordHash": "63bb3e522a48c8dee0bf7cce5df5f8843e8900067e227b9d0166c78dabc6ca5c",
+      "role": "admin",
+      "avatar": "avatar-purple",
+      "createdAt": "2026-12-28T14:30:12.142Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "session-1798468358372",
+      "userId": "guest",
+      "userEmail": "guest",
+      "title": "hello",
+      "personality": "default",
+      "createdAt": 1798468358372,
+      "updatedAt": 1798468358372
+    },
+    {
+      "id": "session-1798470622147",
+      "userId": "guest",
+      "userEmail": "guest",
+      "title": "Current Weather Information Inquiry",
+      "personality": "default",
+      "createdAt": 1798470622147,
+      "updatedAt": 1798470629434
+    },
+    {
+      "id": "session-1798470877763",
+      "userId": "guest",
+      "userEmail": "guest",
+      "title": "General AI Assistance Introduction",
+      "personality": "default",
+      "createdAt": 1798470877763,
+      "updatedAt": 1798470891954
+    },
+    {
+      "id": "session-1798471017404",
+      "userId": "guest",
+      "userEmail": "guest",
+      "title": "General AI Assistance Inquiry",
+      "personality": "default",
+      "createdAt": 1798471017404,
+      "updatedAt": 1798471032723
+    },
+    {
+      "id": "session-1798471305463",
+      "userId": "guest",
+      "userEmail": "guest",
+      "title": "General Assistance Inquiry",
+      "personality": "default",
+      "createdAt": 1798471305463,
+      "updatedAt": 1798471318087
+    },
+    {
+      "id": "session-1798471706766",
+      "userId": "guest",
+      "userEmail": "guest",
+      "title": "Current weather conditions check",
+      "personality": "default",
+      "createdAt": 1798471706766,
+      "updatedAt": 1798471760922
+    },
+    {
+      "id": "session-1798472554060",
+      "userId": "guest",
+      "userEmail": "guest",
+      "title": "Udaipur Trip Instagram Captions",
+      "personality": "default",
+      "createdAt": 1798472554060,
+      "updatedAt": 1798472557416
+    }
+  ],
+  "messages": [
+    {
+      "id": "user-1798468358352",
+      "sessionId": "session-1798468358372",
+      "userId": "guest",
+      "role": "user",
+      "content": "hello",
+      "timestamp": "08:02 PM",
+      "createdAt": 1798468358536
+    },
+    {
+      "id": "user-1798470622146",
+      "sessionId": "session-1798470622147",
+      "userId": "guest",
+      "role": "user",
+      "content": "How's the weather today?",
+      "timestamp": "08:40 PM",
+      "createdAt": 1798470629542
+    },
+    {
+      "id": "ai-1798470629434",
+      "sessionId": "session-1798470622147",
+      "userId": "guest",
+      "role": "assistant",
+      "content": "I don't have access to real-time location data or live weather APIs to check the current weather for you. \n\nCould you please tell me which city or region you are in? Once you let me know, I can guide you on how to check your local weather or provide general climate information for that area!",
+      "timestamp": "08:40 PM",
+      "mode": "default",
+      "createdAt": 1798470629543
+    },
+    {
+      "id": "user-1798470877763",
+      "sessionId": "session-1798470877763",
+      "userId": "guest",
+      "role": "user",
+      "content": "helo\\",
+      "timestamp": "08:44 PM",
+      "createdAt": 1798470892071
+    },
+    {
+      "id": "ai-1798470891954",
+      "sessionId": "session-1798470877763",
+      "userId": "guest",
+      "role": "assistant",
+      "content": "Hello! I am **Elisa.ai**, an intelligent AI assistant developed by Riya Nandha. How can I help you today? \n\n*(You can ask me questions, write code, or chat with me in English, Hindi, Hinglish, or any other regional language you prefer!)*",
+      "timestamp": "08:44 PM",
+      "mode": "default",
+      "createdAt": 1798470892072
+    },
+    {
+      "id": "user-1798471017403",
+      "sessionId": "session-1798471017404",
+      "userId": "guest",
+      "role": "user",
+      "content": "hello",
+      "timestamp": "08:46 PM",
+      "createdAt": 1798471032850
+    },
+    {
+      "id": "ai-1798471032723",
+      "sessionId": "session-1798471017404",
+      "userId": "guest",
+      "role": "assistant",
+      "content": "Hello! I am **Elisa.ai**, an intelligent multilingual AI assistant developed by Riya Nandha. How can I help you today? \n\nआप मुझसे किसी भी भाषा में बात कर सकते हैं—चाहे वह English हो, Hindi, Hinglish, या कोई अन्य भारतीय भाषा!",
+      "timestamp": "08:47 PM",
+      "mode": "default",
+      "createdAt": 1798471032851
+    },
+    {
+      "id": "user-1798471305463",
+      "sessionId": "session-1798471305463",
+      "userId": "guest",
+      "role": "user",
+      "content": "hello",
+      "timestamp": "08:51 PM",
+      "createdAt": 1798471318222
+    },
+    {
+      "id": "ai-1798471310572",
+      "sessionId": "session-1798471305463",
+      "userId": "guest",
+      "role": "assistant",
+      "content": "Hi, I'm Elisa. How can I help you?",
+      "timestamp": "08:51 PM",
+      "mode": "default",
+      "createdAt": 1798471318223
+    },
+    {
+      "id": "user-1798471316805",
+      "sessionId": "session-1798471305463",
+      "userId": "guest",
+      "role": "user",
+      "content": "How's the weather today?",
+      "timestamp": "08:51 PM",
+      "createdAt": 1798471318224
+    },
+    {
+      "id": "ai-1798471318086",
+      "sessionId": "session-1798471305463",
+      "userId": "guest",
+      "role": "assistant",
+      "content": "I don't have access to real-time weather data or your location, so I can't check the current weather for you. \n\nIf you'd like to check the weather, I recommend looking at a dedicated weather app or website like Weather.com, Google Weather, or your phone's built-in weather service! Let me know if there's anything else I can help you with.",
+      "timestamp": "08:51 PM",
+      "mode": "default",
+      "createdAt": 1798471318225
+    },
+    {
+      "id": "user-1798471706765",
+      "sessionId": "session-1798471706766",
+      "userId": "guest",
+      "role": "user",
+      "content": "How's the weather today?",
+      "timestamp": "08:58 PM",
+      "createdAt": 1798471761053
+    },
+    {
+      "id": "ai-1798471722062",
+      "sessionId": "session-1798471706766",
+      "userId": "guest",
+      "role": "assistant",
+      "content": "Which city would you like me to check?",
+      "timestamp": "08:58 PM",
+      "mode": "default",
+      "createdAt": 1798471761054
+    },
+    {
+      "id": "user-1798471726545",
+      "sessionId": "session-1798471706766",
+      "userId": "guest",
+      "role": "user",
+      "content": "How's the weather today?",
+      "timestamp": "08:58 PM",
+      "createdAt": 1798471761055
+    },
+    {
+      "id": "ai-1798471729468",
+      "sessionId": "session-1798471706766",
+      "userId": "guest",
+      "role": "assistant",
+      "content": "Which city would you like me to check?",
+      "timestamp": "08:58 PM",
+      "mode": "default",
+      "createdAt": 1798471761056
+    },
+    {
+      "id": "user-1798471730028",
+      "sessionId": "session-1798471706766",
+      "userId": "guest",
+      "role": "user",
+      "content": "How's the weather today?",
+      "timestamp": "08:58 PM",
+      "createdAt": 1798471761057
+    },
+    {
+      "id": "ai-1798471734401",
+      "sessionId": "session-1798471706766",
+      "userId": "guest",
+      "role": "assistant",
+      "content": "Which city would you like me to check?",
+      "timestamp": "08:58 PM",
+      "mode": "default",
+      "createdAt": 1798471761058
+    },
+    {
+      "id": "user-1798471755920",
+      "sessionId": "session-1798471706766",
+      "userId": "guest",
+      "role": "user",
+      "content": "vadodara",
+      "timestamp": "08:59 PM",
+      "createdAt": 1798471761059
+    },
+    {
+      "id": "ai-1798471760922",
+      "sessionId": "session-1798471706766",
+      "userId": "guest",
+      "role": "assistant",
+      "content": "Here is the current weather update for **Vadodara, Gujarat**:\n\n* **Condition:** Clear sky\n* **Temperature:** 21.2°C (feels like 19.5°C)\n* **Humidity:** 49%\n* **Wind Speed:** 11.9 km/h\n\n### 3-Day Forecast\n\n| Date | Condition | Temperature Range | Rain Chance |\n| :--- | :--- | :--- | :--- |\n| **Today (Dec 28)** | Clear sky | 13°C / 27°C | 0% |\n| **Dec 29** | Overcast | 15.1°C / 28.1°C | 0% |\n| **Dec 30** | Overcast | 17°C / 28.2°C | 0% |",
+      "timestamp": "08:59 PM",
+      "mode": "default",
+      "createdAt": 1798471761060
+    },
+    {
+      "id": "user-1798472554060",
+      "sessionId": "session-1798472554060",
+      "userId": "guest",
+      "role": "user",
+      "content": "i jst had an udaipur trip i want caption",
+      "timestamp": "09:12 PM",
+      "createdAt": 1798472557599
+    },
+    {
+      "id": "ai-1798472557415",
+      "sessionId": "session-1798472554060",
+      "userId": "guest",
+      "role": "assistant",
+      "content": "Here are a few caption options for your Udaipur trip, depending on the vibe of your photos:\n\n**Royal & Aesthetic**\n* Lost in the city of lakes and royal tales. 🏰✨\n* Udaipur: Where every corner feels like a palace.\n* Sunsets by the lake hit different here. 🌅\n* Living my best royal life in the Venice of the East.\n\n**Short & Sweet**\n* Udaipur state of mind. 💙\n* White City magic.\n* Palace views and lakeside blues.\n* Romanticizing every moment in Udaipur.\n\n**Fun & Travel-focused**\n* Came for the palaces, stayed for the lakes (and the pyaaz kachoris). 🥟\n* Boat rides and historic vibes. ⛵\n* Collecting moments in Rajasthan.\n\nLet me know if you want one customized for a specific photo (like a boat ride, Lake Pichola, or City Palace)!",
+      "timestamp": "09:12 PM",
+      "mode": "default",
+      "createdAt": 1798472557600
+    }
+  ],
+  "settings": [],
+  "auditLogs": [],
+  "serverStartTime": 1798468212141,
+  "profiles": []
+}
